@@ -1,0 +1,20 @@
+meta {
+  name: process-video
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3333/api/process-video
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {"url": "https://www.youtube.com/watch?v=E5_MRQSAKII"}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

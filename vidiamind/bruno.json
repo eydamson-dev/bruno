@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "vidiamind",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

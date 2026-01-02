@@ -1,0 +1,23 @@
+meta {
+  name: api/ask
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3333/api/ask
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "videoId": "yhK-bnf4HYg",
+    "question": "What is the main topic of the video and what are the key takeaways?"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
